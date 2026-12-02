@@ -1,16 +1,45 @@
-## Hi there 👋
+# Olá! Seja bem-vindo(a) ao meu GitHub 👋
 
-<!--
-**priscilastat-lab/priscilastat-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Machine Learning | Explorando Inteligência Artificial
 
-Here are some ideas to get you started:
+Estou iniciando minha jornada na área de tecnologia, com interesse em Machine Learning, Inteligência Artificial e análise de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou aprendendo a desenvolver projetos práticos, explorar conjuntos de dados e construir modelos de aprendizado de máquina.
+
+## Áreas de interesse
+
+- Machine Learning
+- Inteligência Artificial
+- Ciência de Dados
+- Análise e visualização de dados
+
+## Tecnologias em estudo
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- XGBoost
+- SHAP
+- Google Colab
+
+## Projetos
+
+### Credit Card Fraud Detection
+
+Projeto de Machine Learning para detecção de fraudes em transações com cartão de crédito.
+
+- Análise exploratória de dados
+- Tratamento de dados desbalanceados
+- Regressão Logística, Random Forest e XGBoost
+- Avaliação de modelos com Precision, Recall e F1-score
+- Interpretabilidade com SHAP
+
+## Atualmente aprendendo
+
+Aprofundando meus conhecimentos em Python, Machine Learning e desenvolvimento de projetos práticos.
+
+---
+
+*Aprendendo, construindo e evoluindo um projeto de cada vez.*
